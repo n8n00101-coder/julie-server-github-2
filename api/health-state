@@ -1,0 +1,1 @@
+{"ok": true, "state": true, "provider": "github-pages", "version": "2026-12-30-githubpages-2", "static": true, "tier": "static-failover-mirror", "note": "static node: no KV/DO/chat brain; client failover mirror only"}
