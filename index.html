@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Julie</title>
+<body style="font-family:sans-serif;padding:24px;background:#111;color:#eee"><h1>Julie</h1>
+<p>Backup node (GitHub Pages, static failover mirror) — 2026-12-30-githubpages-2</p><p id=s>Checking servers…</p><ul id=l></ul>
+<script>
+const POOL=["https://divya.n8n00101.workers.dev/api", "https://divya-app.n8n00101.workers.dev/api"];
+(async()=>{let first=null;for(const b of POOL){let ok=false,ver="";try{const r=await fetch(b+"/health-state",{cache:"no-store"});const j=await r.json().catch(()=>({}));ok=!!(r.ok&&j.ok);ver=j.version||"";}catch(e){}
+const li=document.createElement("li");li.textContent=b+" — "+(ok?"healthy":"down")+(ver?" ("+ver+")":"");document.getElementById("l").appendChild(li);if(ok&&!first)first=b;}
+document.getElementById("s").innerHTML=first?('Healthy server: <a style="color:#8cf" href="'+first.replace(/\/api$/,"")+'">'+first+'</a>'):"All pool servers down right now — honest, no fake reply.";})();
+</script></body>
