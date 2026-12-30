@@ -1,0 +1,1 @@
+{"ok": true, "version": "2026-12-30-githubpages-2", "pool": ["https://divya.n8n00101.workers.dev/api", "https://divya-app.n8n00101.workers.dev/api"], "probe": "/health-state", "note": "probe in order, first ok:true serves; this static node itself cannot proxy chat"}
